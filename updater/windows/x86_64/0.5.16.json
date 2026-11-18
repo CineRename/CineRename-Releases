@@ -1,0 +1,19 @@
+{
+  "version": "0.5.16",
+  "pub_date": "2026-11-18T13:03:38.300Z",
+  "notes": "CineRename 0.5.16",
+  "platforms": {
+    "windows-x86_64-msi": {
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.16/CineRename_0.5.16_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQis0SHNLSURiR0xIL2NJY2JvT1FCeEk2dXlOak91NTc5bHYzdmNwS09CbVYrZUd0L3A0Vm1GcVBYeVp3OEF4Qnd1UXlLS1BEdXhSeDNQaklsVGk2d0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDA1OTY5CWZpbGU6Q2luZVJlbmFtZV8wLjUuMTZfeDY0X2VuLVVTLm1zaQo5amZCbitnSEdrZzI5bjdHaldZaFVDNmxXN2hLNUNMZmgrSzhMd0hqQ3FzVTVLalZraDZCVmsraytIWXI1VVNGUDViMjVXT1IyYXd5dDA2WVI1QkVCQT09Cg=="
+    },
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.16/CineRename_0.5.16_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjhRUC9mejg1NTBVc2ZwbjJIWC9PWEhLUFgzaTJjYkhPUGwrQTk0NDRWODg4ODNzNHVvOGd1YVQxMGh3cE5WT09XWjllRUVQdFJndlBzb0N0MGl4WFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDA1OTY5CWZpbGU6Q2luZVJlbmFtZV8wLjUuMTZfeDY0LXNldHVwLmV4ZQoybDRVdUtZZE9aZytiR3hMellma1M2UXR1WXZnalpuNllFL1FTVk81bW9MSlBoOEt3MGhPNnhVK0JUaTRsK3NVTkFXOGFSMm9yVlVBZU51cFROWnVBZz09Cg=="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.16/CineRename_0.5.16_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjhRUC9mejg1NTBVc2ZwbjJIWC9PWEhLUFgzaTJjYkhPUGwrQTk0NDRWODg4ODNzNHVvOGd1YVQxMGh3cE5WT09XWjllRUVQdFJndlBzb0N0MGl4WFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDA1OTY5CWZpbGU6Q2luZVJlbmFtZV8wLjUuMTZfeDY0LXNldHVwLmV4ZQoybDRVdUtZZE9aZytiR3hMellma1M2UXR1WXZnalpuNllFL1FTVk81bW9MSlBoOEt3MGhPNnhVK0JUaTRsK3NVTkFXOGFSMm9yVlVBZU51cFROWnVBZz09Cg=="
+    }
+  }
+}
