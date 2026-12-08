@@ -2,7 +2,7 @@
 
 Download CineRename directly from this page. The links below always point to the latest published version.
 
-Current version: 0.5.16
+Current version: 0.5.17
 
 ## Recommended Downloads
 
@@ -10,38 +10,38 @@ Choose your operating system. These links are regenerated automatically by the r
 
 ### Windows
 
-- [Installer .exe, recommended](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_x64-setup.exe) (9.2 MB)
-- [Installer .msi](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_x64_en-US.msi) (12.6 MB)
-- [Portable .zip](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_portable_windows_x64.zip) (12.3 MB)
+- [Installer .exe, recommended](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_x64-setup.exe) (9.2 MB)
+- [Installer .msi](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_x64_en-US.msi) (12.6 MB)
+- [Portable .zip](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_portable_windows_x64.zip) (12.3 MB)
 
 ### macOS
 
-- [Apple Silicon .dmg](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_aarch64.dmg) (13.7 MB)
-- [Intel .dmg](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_x64.dmg) (15.0 MB)
-- [Apple Silicon .pkg](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_macos_arm64.pkg) (11.9 MB)
-- [Intel .pkg](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_macos_x64.pkg) (12.9 MB)
+- [Apple Silicon .dmg](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_aarch64.dmg) (13.7 MB)
+- [Intel .dmg](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_x64.dmg) (15.0 MB)
+- [Apple Silicon .pkg](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_macos_arm64.pkg) (11.9 MB)
+- [Intel .pkg](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_macos_x64.pkg) (12.9 MB)
 
 macOS builds are currently unsigned. If macOS blocks the first launch, use **Open Anyway** from System Settings > Privacy & Security.
 
 ### Linux Desktop
 
-- [AppImage x64, recommended](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_amd64.AppImage) (84.7 MB)
-- [Debian / Ubuntu .deb](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_amd64.deb) (13.3 MB)
-- [Fedora / openSUSE .rpm](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename-0.5.16-1.x86_64.rpm) (13.3 MB)
-- [Portable POSIX archive](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_portable_posix_x64.tar.xz) (9.6 MB)
+- [AppImage x64, recommended](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_amd64.AppImage) (84.7 MB)
+- [Debian / Ubuntu .deb](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_amd64.deb) (13.3 MB)
+- [Fedora / openSUSE .rpm](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename-0.5.17-1.x86_64.rpm) (13.3 MB)
+- [Portable POSIX archive](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_portable_posix_x64.tar.xz) (9.6 MB)
 
 ### NAS, Servers And Docker
 
-- [Static NAS Linux x64 tarball](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_nas_linux_x86_64.tar.xz) (7.1 MB)
-- [Static NAS Linux arm64 tarball](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_nas_linux_aarch64.tar.xz) (6.4 MB)
-- [Docker image archive x64](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_docker_linux_amd64.tar.gz) (69.0 MB)
-- [Docker image archive arm64](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.16_docker_linux_arm64.tar.gz) (66.4 MB)
+- [Static NAS Linux x64 tarball](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_nas_linux_x86_64.tar.xz) (7.1 MB)
+- [Static NAS Linux arm64 tarball](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_nas_linux_aarch64.tar.xz) (6.4 MB)
+- [Docker image archive x64](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_docker_linux_amd64.tar.gz) (69.0 MB)
+- [Docker image archive arm64](https://github.com/CineRename/CineRename-Releases/releases/latest/download/CineRename_0.5.17_docker_linux_arm64.tar.gz) (66.4 MB)
 
 Docker archives can be loaded with:
 
 ```bash
-docker load -i CineRename_0.5.16_docker_linux_amd64.tar.gz
-docker run --rm -v /path/to/config:/config -v /path/to/media:/media cinerename:0.5.16 auto /media/Inbox --to /media/Library --subs fr --json
+docker load -i CineRename_0.5.17_docker_linux_amd64.tar.gz
+docker run --rm -v /path/to/config:/config -v /path/to/media:/media cinerename:0.5.17 auto /media/Inbox --to /media/Library --subs fr --json
 ```
 
 ## Documentation
@@ -64,18 +64,18 @@ docker run --rm -v /path/to/config:/config -v /path/to/media:/media cinerename:0
 
 Direct desktop builds use the `updater/` JSON files in this repository. Store and package-manager builds should use their own update channel.
 
-- macOS arm64 current-version path: `updater/darwin/aarch64/0.5.16.json`
+- macOS arm64 current-version path: `updater/darwin/aarch64/0.5.17.json`
 - macOS arm64 legacy path, frozen on 0.5.0: `updater/darwin/aarch64/latest.json`
-- macOS x64 current-version path: `updater/darwin/x86_64/0.5.16.json`
+- macOS x64 current-version path: `updater/darwin/x86_64/0.5.17.json`
 - macOS x64 legacy path, frozen on 0.5.0: `updater/darwin/x86_64/latest.json`
-- Linux x64 current-version path: `updater/linux/x86_64/0.5.16.json`
+- Linux x64 current-version path: `updater/linux/x86_64/0.5.17.json`
 - Linux x64 legacy path: `updater/linux/x86_64/latest.json`
-- Windows x64 current-version path: `updater/windows/x86_64/0.5.16.json`
+- Windows x64 current-version path: `updater/windows/x86_64/0.5.17.json`
 - Windows x64 legacy path: `updater/windows/x86_64/latest.json`
 
 ## Notes
 
 - Windows and macOS installers are unsigned for now.
-- macOS installations still on 0.5.0 must install 0.5.16 manually from a .dmg or .pkg because their legacy updater remains frozen on 0.5.0.
-- Version 0.5.16 is the current stable CineRename release.
+- macOS installations still on 0.5.0 must install 0.5.17 manually from a .dmg or .pkg because their legacy updater remains frozen on 0.5.0.
+- Version 0.5.17 is the current stable CineRename release.
 - Support, bug reports and feature requests: cinerename@gmail.com

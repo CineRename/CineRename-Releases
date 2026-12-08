@@ -1,0 +1,15 @@
+{
+  "version": "0.5.17",
+  "pub_date": "2026-12-08T13:00:39.906Z",
+  "notes": "CineRename 0.5.17",
+  "platforms": {
+    "darwin-aarch64-app": {
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_macos_arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjVUTnBXZzNxVUVQVEk2NmlzSzZkUTZDMlFnRXE4UWc2Q3J3MFE1eXlCRmtIQnRtV0dDYXZmNnVzNkwwTzVYMjErTmhGeXhESHc0WWQ0MzBiWnZOTFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMyMTU4CWZpbGU6Q2luZVJlbmFtZS5hcHAudGFyLmd6Ck53NlZER2dQMGJXRlFKVVhLQmwrUFlBZmJmWmJadlcybVlCWFV5QW1qUDY2QVB4QjdTTUJaWXVld0UrV1VBUmtPUm5NQjhjVU82SExrK3ptVXVVT0FBPT0K"
+    },
+    "darwin-aarch64": {
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_macos_arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjVUTnBXZzNxVUVQVEk2NmlzSzZkUTZDMlFnRXE4UWc2Q3J3MFE1eXlCRmtIQnRtV0dDYXZmNnVzNkwwTzVYMjErTmhGeXhESHc0WWQ0MzBiWnZOTFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMyMTU4CWZpbGU6Q2luZVJlbmFtZS5hcHAudGFyLmd6Ck53NlZER2dQMGJXRlFKVVhLQmwrUFlBZmJmWmJadlcybVlCWFV5QW1qUDY2QVB4QjdTTUJaWXVld0UrV1VBUmtPUm5NQjhjVU82SExrK3ptVXVVT0FBPT0K"
+    }
+  }
+}
