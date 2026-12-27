@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "productName": "CineRename",
+  "version": "0.5.20",
+  "generatedAt": "2026-12-27T18:53:30.568Z",
+  "locales": {
+    "en": {
+      "locale": "en",
+      "title": "CineRename 0.5.20",
+      "badge": "Latest release",
+      "items": [
+        "Improved plan presentation and pricing details in the app.",
+        "Improved rename error handling on macOS."
+      ]
+    },
+    "fr": {
+      "locale": "fr",
+      "title": "CineRename 0.5.20",
+      "badge": "Derniere version",
+      "items": [
+        "Amélioration de la présentation des offres et des informations tarifaires dans l'application.",
+        "Amélioration de la gestion des erreurs de renommage sur macOS."
+      ]
+    },
+    "es": {
+      "locale": "es",
+      "title": "CineRename 0.5.20",
+      "badge": "Ultima version",
+      "items": [
+        "Mejora en la presentación de los planes y precios dentro de la aplicación.",
+        "Mejora en la gestión de errores de renombrado en macOS."
+      ]
+    },
+    "zh": {
+      "locale": "zh",
+      "title": "CineRename 0.5.20",
+      "badge": "最新版本",
+      "items": [
+        "优化了应用内的方案与价格展示。",
+        "改进了 macOS 上的重命名错误处理。"
+      ]
+    }
+  }
+}
