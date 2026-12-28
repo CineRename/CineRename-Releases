@@ -28,7 +28,6 @@ Full installation and usage docs are available at [cinerename.app/docs](https://
 
 - Added recovery options in History and Studio to retry or unblock interrupted rename batches.
 - Improved stability and performance for large batches on Windows and across the remote WebUI and CLI.
-- Updated Pro Lifetime pricing details to €40.
 
 ## Notes Before Installing
 
