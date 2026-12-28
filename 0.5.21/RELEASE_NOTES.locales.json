@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "productName": "CineRename",
+  "version": "0.5.21",
+  "generatedAt": "2026-12-28T15:08:27.655Z",
+  "locales": {
+    "en": {
+      "locale": "en",
+      "title": "CineRename 0.5.21",
+      "badge": "Latest release",
+      "items": [
+        "Added recovery options in History and Studio to retry or unblock interrupted rename batches.",
+        "Improved stability and performance for large batches on Windows and across the remote WebUI and CLI.",
+        "Updated Pro Lifetime pricing details to €40."
+      ]
+    },
+    "fr": {
+      "locale": "fr",
+      "title": "CineRename 0.5.21",
+      "badge": "Derniere version",
+      "items": [
+        "Ajout d'options de récupération dans l'Historique et le Studio pour réessayer ou débloquer un lot de renommage interrompu.",
+        "Amélioration de la stabilité et des performances sur les gros lots Windows ainsi que dans l'interface Web distante et la CLI.",
+        "Mise à jour du tarif Pro à vie à 40 €."
+      ]
+    },
+    "es": {
+      "locale": "es",
+      "title": "CineRename 0.5.21",
+      "badge": "Ultima version",
+      "items": [
+        "Se añadieron opciones de recuperación en el Historial y en Studio para reintentar o desbloquear lotes interrumpidos.",
+        "Mejoras de estabilidad y rendimiento en lotes grandes de Windows, en la interfaz web remota y en la CLI.",
+        "Actualización del precio Pro de por vida a 40 €."
+      ]
+    },
+    "zh": {
+      "locale": "zh",
+      "title": "CineRename 0.5.21",
+      "badge": "最新版本",
+      "items": [
+        "在历史记录和 Studio 中新增恢复选项，可重试恢复或解锁中断的重命名批次。",
+        "提升了 Windows 大批量处理以及远程 Web 界面和 CLI 的稳定性与性能。",
+        "更新了 Pro 终身版价格信息为 40 €。"
+      ]
+    }
+  }
+}

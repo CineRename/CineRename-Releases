@@ -1,15 +1,15 @@
 {
-  "version": "0.5.20",
-  "pub_date": "2026-12-27T18:53:29.836Z",
-  "notes": "CineRename 0.5.20",
+  "version": "0.5.21",
+  "pub_date": "2026-12-28T15:08:26.993Z",
+  "notes": "CineRename 0.5.21",
   "platforms": {
     "darwin-aarch64-app": {
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_macos_arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjdHNmJQYzZXcWVKdERXTHdKTkxPbGVUeUtGbGkyVGtzOVJ0Wk8vczJPdUpIM01WUXYyekxxbmNPSjNmVUcyMjZvdHdxdFFvR1dlLzA4b1NTRHRxY2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk2MTc5CWZpbGU6Q2luZVJlbmFtZS5hcHAudGFyLmd6Clo4NGVMZEh0QUd3UHZlbkU4NlhUU1JmNGlCRm9yamI0ZkZaZUVGVHdacDV0L0UyWjVRcUNJc25EZkVoZnBGbVNXY3F2Q3hJRis2MUNpZGVha1c0TURRPT0K"
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_macos_arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjJaMHMycXFGY29FNEtobWRrNkl5VzRXOCtOUFJXSVk3YWVtZTBSc3VCM2lDY3dMUWhFdmd4M3JaUmxHN2NvZUgySTJFNUp5czZqb284bnRVUzhFb3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDcwNDM1CWZpbGU6Q2luZVJlbmFtZS5hcHAudGFyLmd6CmNMWjZ2ZzYzdUpreEpzdzFCOGRhalBOU3R4cDg4a0JQRnhvNmg1SHZOU2xtSVIyNlZxKzlOU1pDYTdFQTVtNFNQbHl0TlN6YmM5S0VLeUp1cjhOUENRPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_macos_arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjdHNmJQYzZXcWVKdERXTHdKTkxPbGVUeUtGbGkyVGtzOVJ0Wk8vczJPdUpIM01WUXYyekxxbmNPSjNmVUcyMjZvdHdxdFFvR1dlLzA4b1NTRHRxY2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk2MTc5CWZpbGU6Q2luZVJlbmFtZS5hcHAudGFyLmd6Clo4NGVMZEh0QUd3UHZlbkU4NlhUU1JmNGlCRm9yamI0ZkZaZUVGVHdacDV0L0UyWjVRcUNJc25EZkVoZnBGbVNXY3F2Q3hJRis2MUNpZGVha1c0TURRPT0K"
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_macos_arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjJaMHMycXFGY29FNEtobWRrNkl5VzRXOCtOUFJXSVk3YWVtZTBSc3VCM2lDY3dMUWhFdmd4M3JaUmxHN2NvZUgySTJFNUp5czZqb284bnRVUzhFb3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDcwNDM1CWZpbGU6Q2luZVJlbmFtZS5hcHAudGFyLmd6CmNMWjZ2ZzYzdUpreEpzdzFCOGRhalBOU3R4cDg4a0JQRnhvNmg1SHZOU2xtSVIyNlZxKzlOU1pDYTdFQTVtNFNQbHl0TlN6YmM5S0VLeUp1cjhOUENRPT0K"
     }
   }
 }
