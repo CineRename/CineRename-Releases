@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "productName": "CineRename",
+  "version": "0.5.22",
+  "generatedAt": "2026-12-29T11:50:54.326Z",
+  "locales": {
+    "en": {
+      "locale": "en",
+      "title": "CineRename 0.5.22",
+      "badge": "Latest release",
+      "items": [
+        "Improved Windows reliability across external drives, network shares, and app updates.",
+        "Refined layout responsiveness in Settings and across the interface."
+      ]
+    },
+    "fr": {
+      "locale": "fr",
+      "title": "CineRename 0.5.22",
+      "badge": "Derniere version",
+      "items": [
+        "Amélioration de la fiabilité sous Windows (disques externes, partages réseau et mises à jour).",
+        "Amélioration de l'affichage adaptatif dans les Paramètres et dans l'interface."
+      ]
+    },
+    "es": {
+      "locale": "es",
+      "title": "CineRename 0.5.22",
+      "badge": "Ultima version",
+      "items": [
+        "Mejoras de estabilidad en Windows para discos externos, carpetas de red y actualizaciones.",
+        "Mejoras de diseño adaptable en Configuración y en toda la interfaz."
+      ]
+    },
+    "zh": {
+      "locale": "zh",
+      "title": "CineRename 0.5.22",
+      "badge": "最新版本",
+      "items": [
+        "提升了 Windows 下外接硬盘、网络共享和应用更新的稳定性。",
+        "优化了设置页面及整体界面的自适应布局。"
+      ]
+    }
+  }
+}
