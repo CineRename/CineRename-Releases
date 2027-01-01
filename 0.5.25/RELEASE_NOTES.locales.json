@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "productName": "CineRename",
+  "version": "0.5.25",
+  "generatedAt": "2027-01-01T15:28:01.308Z",
+  "locales": {
+    "en": {
+      "locale": "en",
+      "title": "CineRename 0.5.25",
+      "badge": "Latest release",
+      "items": [
+        "Faster upgrade to CineRename Pro directly from the upgrade prompt.",
+        "Improved responsive layout on the License screen for smaller windows.",
+        "General stability and reliability improvements."
+      ]
+    },
+    "fr": {
+      "locale": "fr",
+      "title": "CineRename 0.5.25",
+      "badge": "Derniere version",
+      "items": [
+        "Passage à CineRename Pro plus rapide directement depuis la fenêtre de mise à niveau.",
+        "Mise en page améliorée de l'écran Licence sur les fenêtres plus étroites.",
+        "Améliorations générales de stabilité et de fiabilité."
+      ]
+    },
+    "es": {
+      "locale": "es",
+      "title": "CineRename 0.5.25",
+      "badge": "Ultima version",
+      "items": [
+        "Actualización más rápida a CineRename Pro directamente desde el aviso de mejora.",
+        "Diseño adaptable mejorado en la pantalla de Licencia para ventanas más estrechas.",
+        "Mejoras generales de estabilidad y fiabilidad."
+      ]
+    },
+    "zh": {
+      "locale": "zh",
+      "title": "CineRename 0.5.25",
+      "badge": "最新版本",
+      "items": [
+        "支持从升级提示窗口更快捷地升级至 CineRename Pro。",
+        "优化了许可证页面在较窄窗口下的自适应布局。",
+        "常规稳定性与可靠性改进。"
+      ]
+    }
+  }
+}
