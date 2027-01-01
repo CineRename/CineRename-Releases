@@ -1,0 +1,140 @@
+{
+  "productName": "CineRename",
+  "version": "0.5.24",
+  "generatedAt": "2027-01-01T13:27:59.205Z",
+  "gitCommit": "bccd93701e453366f971fadb0f74e511d7f13d9a",
+  "appRepository": "https://github.com/CineRename/CineRename",
+  "releaseRepository": "https://github.com/CineRename/CineRename-Releases",
+  "artifacts": [
+    {
+      "file": "CineRename_0.5.24_aarch64.dmg",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_aarch64.dmg",
+      "size": 14898661
+    },
+    {
+      "file": "CineRename_0.5.24_amd64.AppImage",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_amd64.AppImage",
+      "size": 89180664
+    },
+    {
+      "file": "CineRename_0.5.24_amd64.AppImage.sig",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_amd64.AppImage.sig",
+      "size": 424
+    },
+    {
+      "file": "CineRename_0.5.24_amd64.deb",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_amd64.deb",
+      "size": 14399084
+    },
+    {
+      "file": "CineRename_0.5.24_amd64.deb.sig",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_amd64.deb.sig",
+      "size": 416
+    },
+    {
+      "file": "cinerename_0.5.24_amd64.snap",
+      "source": "release-artifacts/0.5.24/cinerename_0.5.24_amd64.snap",
+      "size": 87920640
+    },
+    {
+      "file": "CineRename_0.5.24_docker_linux_amd64.tar.gz",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_docker_linux_amd64.tar.gz",
+      "size": 72864594
+    },
+    {
+      "file": "CineRename_0.5.24_docker_linux_arm64.tar.gz",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_docker_linux_arm64.tar.gz",
+      "size": 70124967
+    },
+    {
+      "file": "CineRename_0.5.24_macos_arm64.app.tar.gz",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_macos_arm64.app.tar.gz",
+      "size": 13297925
+    },
+    {
+      "file": "CineRename_0.5.24_macos_arm64.app.tar.gz.sig",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_macos_arm64.app.tar.gz.sig",
+      "size": 408
+    },
+    {
+      "file": "CineRename_0.5.24_macos_arm64.pkg",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_macos_arm64.pkg",
+      "size": 12971204
+    },
+    {
+      "file": "CineRename_0.5.24_macos_x64.app.tar.gz",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_macos_x64.app.tar.gz",
+      "size": 14361409
+    },
+    {
+      "file": "CineRename_0.5.24_macos_x64.app.tar.gz.sig",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_macos_x64.app.tar.gz.sig",
+      "size": 408
+    },
+    {
+      "file": "CineRename_0.5.24_macos_x64.pkg",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_macos_x64.pkg",
+      "size": 14144596
+    },
+    {
+      "file": "CineRename_0.5.24_nas_linux_aarch64.tar.xz",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_nas_linux_aarch64.tar.xz",
+      "size": 6873636
+    },
+    {
+      "file": "CineRename_0.5.24_nas_linux_x86_64.tar.xz",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_nas_linux_x86_64.tar.xz",
+      "size": 7584808
+    },
+    {
+      "file": "CineRename_0.5.24_portable_posix_x64.tar.xz",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_portable_posix_x64.tar.xz",
+      "size": 10344936
+    },
+    {
+      "file": "CineRename_0.5.24_portable_windows_x64.zip",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_portable_windows_x64.zip",
+      "size": 13352569
+    },
+    {
+      "file": "CineRename_0.5.24_x64_en-US.msi",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_x64_en-US.msi",
+      "size": 13692928
+    },
+    {
+      "file": "CineRename_0.5.24_x64_en-US.msi.sig",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_x64_en-US.msi.sig",
+      "size": 424
+    },
+    {
+      "file": "CineRename_0.5.24_x64-setup.exe",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_x64-setup.exe",
+      "size": 9985603
+    },
+    {
+      "file": "CineRename_0.5.24_x64-setup.exe.sig",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_x64-setup.exe.sig",
+      "size": 424
+    },
+    {
+      "file": "CineRename_0.5.24_x64.dmg",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_x64.dmg",
+      "size": 16336874
+    },
+    {
+      "file": "CineRename_0.5.24_x64.msix",
+      "source": "release-artifacts/0.5.24/CineRename_0.5.24_x64.msix",
+      "size": 13331133
+    },
+    {
+      "file": "CineRename-0.5.24-1.x86_64.rpm",
+      "source": "release-artifacts/0.5.24/CineRename-0.5.24-1.x86_64.rpm",
+      "size": 14397952
+    },
+    {
+      "file": "CineRename-0.5.24-1.x86_64.rpm.sig",
+      "source": "release-artifacts/0.5.24/CineRename-0.5.24-1.x86_64.rpm.sig",
+      "size": 420
+    }
+  ]
+}

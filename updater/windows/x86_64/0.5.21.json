@@ -1,19 +1,19 @@
 {
-  "version": "0.5.23",
-  "pub_date": "2026-12-31T00:18:52.606Z",
-  "notes": "CineRename 0.5.23",
+  "version": "0.5.24",
+  "pub_date": "2027-01-01T13:27:59.368Z",
+  "notes": "CineRename 0.5.24",
   "platforms": {
     "windows-x86_64-msi": {
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.23/CineRename_0.5.23_x64_en-US.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQnpCZEVYN2J6azZIQmxpdmEydTg2SE9GZXBXZnVramdTOFhvcmIybnNqMkJBTDJ3d0NqSkVxdG5FVWJ6N3o2N0poZWF2WG1ndkNrME9zUmttcW1lY2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc0OTAyCWZpbGU6Q2luZVJlbmFtZV8wLjUuMjNfeDY0X2VuLVVTLm1zaQpCZy9LSmtnRDhwVlpvMGc0YUx4VnNTZFp1dUMyc1NPT01zTzBEMjF2UUhRYk5UVFVGenhWYUFNdjlXay83UHR2d2RvTW8zNGw2a2U2MUpWUjZ3amVDUT09Cg=="
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQngyZG9HT2ZZNHlNMnJjaTBnUFkzK1JNdjl4NjRsYW1tcHFRcTZvSHQzVHo2M1k3MlRybkJVSXMySnUvSzVzdS9yU21ibE9DOFdkdmpDNU1UVWtqNXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMwODE4CWZpbGU6Q2luZVJlbmFtZV8wLjUuMjRfeDY0X2VuLVVTLm1zaQpTQ0ZLV053TkN3S0d1Y3FWcDVUS2hqUkc2ZXc0ZzdKcVM0S3E1NlRId2pSSTcxSTNpR0dLL3Z3UmFjS0JuTjZvc3RueFhQSmdCdTNWNXBzS0xjSWRDdz09Cg=="
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.23/CineRename_0.5.23_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQnpvNnRjaUxKK2tWempaL2kzWDBQek51VUpFYzVyb05wK2pWaWtyQVZ6S25tSUIxVnF1QmcrQlpNR25BZTlpajRpSUtPejdIaC9JdXVWT3lsKysrTVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc0OTAyCWZpbGU6Q2luZVJlbmFtZV8wLjUuMjNfeDY0LXNldHVwLmV4ZQpJOCt6dEpwSENiM0t3TzVhUGdDazdya1dNQW9KMTZadU5zM1FSTTRzR2dXTXp6YThBaVluZHFYOWF1dWRtK09nSzVUYXMrMHVNbksva01PT3A1c1pDZz09Cg=="
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjhmcFEzdUxwdlN3ekI3SmxIN1RPMW1XMkswMXRwVGI2NlVBTkpGQ2FvNkpEdW1VTkRvYVh6V2lHcFJOSHBVZTVTNXgrcE5GdmRUTWVGTlNrRVd5YkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMwODE4CWZpbGU6Q2luZVJlbmFtZV8wLjUuMjRfeDY0LXNldHVwLmV4ZQpLS3o4R1RvWGpwR3dacHlKOWNsU0JRNWdOYTVDKzFuZHZMNWROcFQzbjFZRmxxSVpiYkI5YzFHWGt0WFJBNUlOODFFOTRqN0ovbCtnNlNGcjZPVXVDZz09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.23/CineRename_0.5.23_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQnpvNnRjaUxKK2tWempaL2kzWDBQek51VUpFYzVyb05wK2pWaWtyQVZ6S25tSUIxVnF1QmcrQlpNR25BZTlpajRpSUtPejdIaC9JdXVWT3lsKysrTVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc0OTAyCWZpbGU6Q2luZVJlbmFtZV8wLjUuMjNfeDY0LXNldHVwLmV4ZQpJOCt6dEpwSENiM0t3TzVhUGdDazdya1dNQW9KMTZadU5zM1FSTTRzR2dXTXp6YThBaVluZHFYOWF1dWRtK09nSzVUYXMrMHVNbksva01PT3A1c1pDZz09Cg=="
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjhmcFEzdUxwdlN3ekI3SmxIN1RPMW1XMkswMXRwVGI2NlVBTkpGQ2FvNkpEdW1VTkRvYVh6V2lHcFJOSHBVZTVTNXgrcE5GdmRUTWVGTlNrRVd5YkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMwODE4CWZpbGU6Q2luZVJlbmFtZV8wLjUuMjRfeDY0LXNldHVwLmV4ZQpLS3o4R1RvWGpwR3dacHlKOWNsU0JRNWdOYTVDKzFuZHZMNWROcFQzbjFZRmxxSVpiYkI5YzFHWGt0WFJBNUlOODFFOTRqN0ovbCtnNlNGcjZPVXVDZz09Cg=="
     }
   }
 }

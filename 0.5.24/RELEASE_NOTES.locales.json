@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "productName": "CineRename",
+  "version": "0.5.24",
+  "generatedAt": "2027-01-01T13:27:59.991Z",
+  "locales": {
+    "en": {
+      "locale": "en",
+      "title": "CineRename 0.5.24",
+      "badge": "Latest release",
+      "items": [
+        "Refreshed the interface with calmer dark and light palettes, cleaner borders, and consistent spacing across all screens (Studio, History, Subtitles, Duplicates, Audit, Settings, and License).",
+        "Improved readability and accessibility with stronger contrast (including custom accent colors), clearer text sizing, and complete keyboard focus support.",
+        "Unified layouts, icons, tables, and dialogs across the app with cleaner, simpler labels.",
+        "Improved typography and punctuation rendering for Chinese localization."
+      ]
+    },
+    "fr": {
+      "locale": "fr",
+      "title": "CineRename 0.5.24",
+      "badge": "Derniere version",
+      "items": [
+        "Refonte visuelle de l'interface avec des palettes sombre et claire plus sobres, des contours affinés et des alignements harmonisés sur tous les écrans (Studio, Historique, Sous-titres, Doublons, Audit, Paramètres et Licence).",
+        "Amélioration de la lisibilité et de l'accessibilité : contrastes renforcés (y compris avec les couleurs d'accent personnalisées), tailles de texte harmonisées et navigation clavier complétée.",
+        "Interface plus cohérente dans les listes, les tableaux, les fenêtres de dialogue et les icônes, avec des libellés simplifiés.",
+        "Meilleur rendu typographique pour l'interface en chinois."
+      ]
+    },
+    "es": {
+      "locale": "es",
+      "title": "CineRename 0.5.24",
+      "badge": "Ultima version",
+      "items": [
+        "Renovación visual de la interfaz con paletas oscuras y claras más sobrias, bordes refinados y alineación uniforme en todas las pantallas (Studio, Historial, Subtítulos, Duplicados, Auditoría, Ajustes y Licencia).",
+        "Mayor legibilidad y accesibilidad: contrastes mejorados (incluidos los colores de acento personalizados), tamaños de texto más claros y navegación completa por teclado.",
+        "Presentación más coherente en listas, tablas, cuadros de diálogo e iconos, con etiquetas simplificadas.",
+        "Mejor tipografía y puntuación para la interfaz en chino."
+      ]
+    },
+    "zh": {
+      "locale": "zh",
+      "title": "CineRename 0.5.24",
+      "badge": "最新版本",
+      "items": [
+        "全面焕新界面视觉：提供更沉稳的深色与浅色配色、更精致的边框，并统一所有页面（工作区、历史记录、字幕、重复项、审计、设置与许可证）的间距与对齐。",
+        "提升可读性与无障碍体验：增强文字与控件对比度（含自定义强调色），优化字号层级，并补全键盘焦点导航。",
+        "统一应用内的列表、表格、对话框与图标样式，并简化界面文案。",
+        "优化中文界面的排版字体与标点显示效果。"
+      ]
+    }
+  }
+}
