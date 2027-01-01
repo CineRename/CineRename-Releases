@@ -1,23 +1,23 @@
 {
-  "version": "0.5.25",
-  "pub_date": "2027-01-01T15:28:00.786Z",
-  "notes": "CineRename 0.5.25",
+  "version": "0.5.26",
+  "pub_date": "2027-01-01T23:23:34.515Z",
+  "notes": "CineRename 0.5.26",
   "platforms": {
     "linux-x86_64-appimage": {
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQi9GT0d4L0pKdE45ZW9PQVhTRFZVWStrSlEwSlBicUJPQWNCcDNidEVURUcxcVVZYTRJTk1QRXMxeUp1eEdLQ1JlNXJzNXRjQXNBMUIzQnV1SGJFREFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE2NjkyCWZpbGU6Q2luZVJlbmFtZV8wLjUuMjVfYW1kNjQuQXBwSW1hZ2UKV1VkUHNtNDQ0elBRb1dqRUpHelhoSG9vUlh6Z1lqQ1loU3g4OGRYYXo5ejRFTWlkdm8xN3lOMkV4UU1PWnBTQ2l5dVFwZXhJZHdvdDZ6VDZpdmRNQWc9PQo="
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQnliU1hHcDhXM3B5T1FzdHk3bTNZSUxUSUxDdld2c3A5ZlZGcW1QbkladVJOd3dsRFpSNkpnNmxoZU4rMWdKcHhYM3BwTFNYZHlta09yalJ2R0tNalFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQ0NDQzCWZpbGU6Q2luZVJlbmFtZV8wLjUuMjZfYW1kNjQuQXBwSW1hZ2UKcUxVSDZVdUtlV3luT29ERUVWK0FUR1ZUQlRlVEJFSDU5cURiMGZrTm1BVzQwbytCYzFOQWVuZWVVcXRtaWtpWVhGK0Nkd3NDdHBxNGQ3QjM3ZW1yQXc9PQo="
     },
     "linux-x86_64-deb": {
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjBzYWdZUDI1R0JmREs2RmtEUUZpRURsYVJxSmdwVU1WS1ZObnRSeHMvYlBxWU0vZ0ZMODRoZGhVNTM2R2FmczFuSkwra2JOVnRkeXg0RG5jdHlJUndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE2NjkyCWZpbGU6Q2luZVJlbmFtZV8wLjUuMjVfYW1kNjQuZGViCllJRjVVTFh2UHZKN2ZiYmZjd1dWZVlNOTFyMW95djhWY0dBajVTSVM0c1FZWjNKYUFmdW91SU10dnN5R1dLVlBSVjZINW1HU1FrN280ZTlqOGJ3QUNRPT0K"
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjNRK3dYRE1HUWQyZWxjYi9qcVdpL2hUc1pyejk5ZEsvMUFWdFFaR2p3V2h1VXR5VlpRMnpqRncwSnM2K1pIQllKeXR0aU1WZmMwTUlOSTdPNkZYaEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQ0NDQzCWZpbGU6Q2luZVJlbmFtZV8wLjUuMjZfYW1kNjQuZGViCk95emhCbWdaYVRXMk9sUnVDSFBlYXRnNDVNU3FraWF1WmV3L1pheVlZeVpXVEZhNUhCWFZtMjF5NkRxUWs4d25Jb0lBY1FwT2RpaVF2dTEwZjFFd0R3PT0K"
     },
     "linux-x86_64-rpm": {
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename-0.5.25-1.x86_64.rpm",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQng0K3VUSyticjE3RURHWHphVWRCOE9Za2w5Q21RRlBmcWR3em1TenF6NTlZaHVOdFdldXJtelZZTHdXakt5cmFBVzc5T2xKam5lMlFhVjRjZHFDVFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE2NjkyCWZpbGU6Q2luZVJlbmFtZS0wLjUuMjUtMS54ODZfNjQucnBtCnY3c3duNGlaTkdFTldXd2lYWFp5Tm9JbGZJc09MRnliK3JOWlZHMjBncTZOSDZQZ0UvUDFnVExoZ0N3dDByMVNxTU9UUFdlbld1b1E1UlVOWElUSURRPT0K"
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename-0.5.26-1.x86_64.rpm",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQjhNSVliVFFRSHV1S2dlR0NubXNORjBpSFp3ZE43VGhrN01SemFvQ2lMaDBUS3JkcWtNbUlVV1hMWlRnaE53bldXNm9ic3NicldrZGdCcVRZWkdUNVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQ0NDQzCWZpbGU6Q2luZVJlbmFtZS0wLjUuMjYtMS54ODZfNjQucnBtCnNiUVZYcHVxeW85NHI2eko1VWwvRk1CZHU4cGF2VkJvTVczRTY3elF3Ty9TVVkvNWxTSUpTTlZJbG5vbTl1dHlkOUZkRjNzWkRaY1N2OHZWcGtCdERRPT0K"
     },
     "linux-x86_64": {
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQi9GT0d4L0pKdE45ZW9PQVhTRFZVWStrSlEwSlBicUJPQWNCcDNidEVURUcxcVVZYTRJTk1QRXMxeUp1eEdLQ1JlNXJzNXRjQXNBMUIzQnV1SGJFREFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE2NjkyCWZpbGU6Q2luZVJlbmFtZV8wLjUuMjVfYW1kNjQuQXBwSW1hZ2UKV1VkUHNtNDQ0elBRb1dqRUpHelhoSG9vUlh6Z1lqQ1loU3g4OGRYYXo5ejRFTWlkdm8xN3lOMkV4UU1PWnBTQ2l5dVFwZXhJZHdvdDZ6VDZpdmRNQWc9PQo="
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWmtRN2J4SFVXQnliU1hHcDhXM3B5T1FzdHk3bTNZSUxUSUxDdld2c3A5ZlZGcW1QbkladVJOd3dsRFpSNkpnNmxoZU4rMWdKcHhYM3BwTFNYZHlta09yalJ2R0tNalFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQ0NDQzCWZpbGU6Q2luZVJlbmFtZV8wLjUuMjZfYW1kNjQuQXBwSW1hZ2UKcUxVSDZVdUtlV3luT29ERUVWK0FUR1ZUQlRlVEJFSDU5cURiMGZrTm1BVzQwbytCYzFOQWVuZWVVcXRtaWtpWVhGK0Nkd3NDdHBxNGQ3QjM3ZW1yQXc9PQo="
     }
   }
 }

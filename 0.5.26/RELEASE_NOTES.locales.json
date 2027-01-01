@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "productName": "CineRename",
+  "version": "0.5.26",
+  "generatedAt": "2027-01-01T23:23:35.160Z",
+  "locales": {
+    "en": {
+      "locale": "en",
+      "title": "CineRename 0.5.26",
+      "badge": "Latest release",
+      "items": [
+        "Added a local library catalog with incremental scanning so large libraries only process new or modified files.",
+        "Reuses validated identifications and speeds up Studio matching and Library Audit on large folders and NAS shares.",
+        "Added local catalog controls and statistics in Settings → Advanced."
+      ]
+    },
+    "fr": {
+      "locale": "fr",
+      "title": "CineRename 0.5.26",
+      "badge": "Derniere version",
+      "items": [
+        "Ajout d'un catalogue local persistant avec scan incrémental pour ne traiter que les fichiers nouveaux ou modifiés.",
+        "Réutilisation des identifications validées et accélération du Studio et de l'Audit sur les grandes bibliothèques et NAS.",
+        "Ajout des réglages et statistiques du catalogue local dans Paramètres → Avancé."
+      ]
+    },
+    "es": {
+      "locale": "es",
+      "title": "CineRename 0.5.26",
+      "badge": "Ultima version",
+      "items": [
+        "Se añade un catálogo local persistente con escaneo incremental para procesar solo los archivos nuevos o modificados.",
+        "Reutilización de identificaciones validadas y mayor velocidad en Studio y Auditoría para bibliotecas grandes y NAS.",
+        "Nuevos ajustes y estadísticas del catálogo local en Ajustes → Avanzado."
+      ]
+    },
+    "zh": {
+      "locale": "zh",
+      "title": "CineRename 0.5.26",
+      "badge": "最新版本",
+      "items": [
+        "新增本地持久化媒体库目录与增量扫描，大型媒体库仅处理新增或修改的文件。",
+        "自动复用已验证的识别结果，显著提升大型文件夹与 NAS 在 Studio 和媒体库审计中的处理速度。",
+        "在设置 → 高级中新增本地目录管理选项与统计信息。"
+      ]
+    }
+  }
+}
